@@ -6,12 +6,16 @@ const translations = {
     bio2: '他的研究聚焦生成模型与表征学习，涵盖图像、视频、人体动作和时间序列生成。',
     bio3: '他研究数据和潜空间的结构如何影响扩散模型与流匹配的训练和采样，尤其关注少步采样的源分布设计，以及如何利用潜空间的统计结构改进训练目标。',
     bio4: '在计算机图形学方向，他也研究可控三维人体动作生成与实时对话数字人，重点是让虚拟角色在说话和倾听时协调身体、手部和面部动作。',
-    publicationsTitle: '论文', allPublications: '查看 Google Scholar', dynaDescription: '在小波空间进行扩散建模，生成长序列且富有表现力的身体、手部与面部动作，并以统一接口实现动作续接和可控编辑。', moraeDescription: '通过预测被遮挡的关节轨迹学习动作特征，再将其压缩到紧凑的潜空间，用流匹配实现文本驱动的动作生成。',
+    publicationsTitle: '论文', allPublications: '查看 Google Scholar',
+    covalignDescription: '将表征自编码器潜空间中的坐标预处理与误差优先级解耦，用潜空间协方差对齐流匹配损失，以加速收敛并提升生成质量。',
+    dynaDescription: '在小波空间进行扩散建模，生成长序列且富有表现力的身体、手部与面部动作，并以统一接口实现动作续接和可控编辑。',
+    lofaDescription: '将文本生成动作重构为基于可读动作语言的可解释推理过程，再由扩散执行器渲染出连续且便于精细编辑的人体动作。',
+    moraeDescription: '通过预测被遮挡的关节轨迹学习动作特征，再将其压缩到紧凑的潜空间，用流匹配实现文本驱动的动作生成。',
     preprint: 'arXiv 预印本',
     retargetDescription: '通过调整关节姿势和局部变形蒙皮网格，实时修复动画角色的身体穿模。',
     conceptErasureDescription: '评估文本生成图像的扩散模型在擦除某个概念后，仍能生成该概念的难易程度。',
     deeponetDescription: '使用 DeepONet 加速不同光纤参数和输入脉冲条件下的光纤脉冲传播模拟。',
-    paper: '论文', project: '项目主页', code: '代码', copy: '复制引用'
+    paper: '论文', project: '项目主页', code: '代码', checkpoints: '模型权重', copy: '复制引用'
   }
 };
 const translatable = [...document.querySelectorAll('[data-i18n]')];
